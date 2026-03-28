@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 export const api = axios.create({
-  baseURL: 'http://localhost:5000/api', // <- use backend URL
+  baseURL: `https://alumnilink-0k38.onrender.com/api`  , // <- use backend URL
   headers: {
     'Content-Type': 'application/json'
   }
